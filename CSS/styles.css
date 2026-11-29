@@ -1,0 +1,138 @@
+:root {
+  color-scheme: light;
+  font-family: "Segoe UI", "Trebuchet MS", sans-serif;
+  color: #51465f;
+  background: #fffaf5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  padding: 32px 18px;
+  background:
+    radial-gradient(ellipse at 12% 18%, #ffe1e8 0, transparent 34%),
+    radial-gradient(ellipse at 88% 20%, #e1e9ff 0, transparent 34%),
+    radial-gradient(ellipse at 78% 88%, #e1f5e9 0, transparent 36%),
+    #fffaf5;
+}
+
+.contenedor {
+  width: min(100%, 480px);
+  padding: clamp(28px, 7vw, 48px);
+  text-align: center;
+  border: 1px solid rgb(255 255 255 / 85%);
+  border-radius: 28px;
+  background: rgb(255 255 255 / 82%);
+  box-shadow: 0 22px 60px rgb(101 81 120 / 13%);
+  backdrop-filter: blur(12px);
+}
+
+h1 {
+  margin: 0;
+  color: #745a91;
+  font-size: clamp(1.8rem, 7vw, 2.45rem);
+  letter-spacing: -0.045em;
+}
+
+.contenedor p {
+  margin: 12px 0 30px;
+  color: #8d8297;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+input {
+  width: 100%;
+  min-height: 54px;
+  margin-bottom: 16px;
+  padding: 0 17px;
+  border: 2px solid #eee5f5;
+  border-radius: 15px;
+  outline: none;
+  background: #fdfaff;
+  color: #51465f;
+  font: inherit;
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+input::placeholder {
+  color: #b4a9bd;
+}
+
+input:focus {
+  border-color: #b9a2dc;
+  box-shadow: 0 0 0 4px rgb(185 162 220 / 20%);
+}
+
+button {
+  min-height: 48px;
+  margin: 0 5px 8px;
+  padding: 0 21px;
+  border: 0;
+  border-radius: 14px;
+  color: #51465f;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+  transition: transform 160ms ease, box-shadow 160ms ease, filter 160ms ease;
+}
+
+#btnSaludar {
+  background: #d9c8f2;
+  box-shadow: 0 5px 12px rgb(157 128 198 / 18%);
+}
+
+#btnLimpiar {
+  background: #d5efdf;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  filter: saturate(1.08);
+  box-shadow: 0 8px 18px rgb(101 81 120 / 14%);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+button:focus-visible {
+  outline: 3px solid #9272bb;
+  outline-offset: 3px;
+}
+
+#resultado {
+  min-height: 58px;
+  margin-top: 20px;
+  padding: 17px;
+  border: 1px solid #f5dfc6;
+  border-radius: 15px;
+  background: #fff5e8;
+  color: #79644f;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 380px) {
+  button {
+    width: 100%;
+    margin: 0 0 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
